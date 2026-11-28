@@ -1,0 +1,25 @@
+{
+  "name": "Mindora",
+  "short_name": "Mindora",
+  "description": "Бесплатная виртуальная доска. Файлы хранятся у вас на компьютере.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6965db",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/vnd.mindora+json": [".mindora"],
+        "application/vnd.excalidraw+json": [".excalidraw"]
+      },
+      "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }],
+      "launch_type": "single-client"
+    }
+  ],
+  "launch_handler": { "client_mode": "focus-existing" }
+}
